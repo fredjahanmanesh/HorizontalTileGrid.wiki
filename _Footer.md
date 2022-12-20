@@ -1,1 +1,1 @@
-### Documentations are located [here](https://farshadjahanmanesh.github.io/HorizontalTileGrid/documentation/horizontaltilegrid/).
+### Documentations are located [here](https://farshadjahanmanesh.github.io/HorizontalTileGrid/documentation/horizontaltilegrid/horizontaltilegrid).
